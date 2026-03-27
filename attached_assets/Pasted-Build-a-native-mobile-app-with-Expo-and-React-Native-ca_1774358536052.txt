@@ -1,0 +1,82 @@
+Build a native mobile app with Expo and React Native called FlipFrame.
+
+FlipFrame is a beginner-friendly frame-by-frame animation app, like a digital flipbook. Users draw one frame at a time, then create the next frame while seeing the previous frame as a semi-transparent guide behind it.
+
+Project requirements:
+
+TECH STACK
+- Use Expo with React Native
+- Use Expo Router for navigation
+- Use TypeScript
+- Use a graphics/drawing solution appropriate for a high-performance mobile drawing canvas
+- Structure the code cleanly so export and cloud sync can be added later
+
+SCREENS
+1. Home screen
+- Button: New Project
+- List of recent local projects
+- Button: Open Project
+
+2. New Project screen
+- Project name
+- Canvas size preset
+- Background color
+- Default FPS
+- Create Project button
+
+3. Editor screen
+- Main drawing canvas with touch input
+- Freehand drawing support
+- Brush tool
+- Eraser tool
+- Undo and redo
+- Clear current frame
+- Save current frame
+- Add next frame
+- Go to previous frame
+- Go to next frame
+- Duplicate frame
+- Delete frame
+- Horizontal thumbnail strip of frames at the bottom
+- Show the previous frame behind the current frame as an onion-skin overlay
+- Add an opacity slider for the previous-frame overlay
+- Add a toggle to turn onion skin on and off
+
+4. Preview screen
+- Play and pause animation
+- Loop playback
+- FPS slider
+- Scrub through frames manually
+
+DATA MODEL
+- A project contains:
+  - id
+  - name
+  - createdAt
+  - updatedAt
+  - width
+  - height
+  - backgroundColor
+  - fps
+  - frames[]
+- A frame contains:
+  - id
+  - index
+  - drawing data
+  - thumbnail
+  - updatedAt
+
+BEHAVIOR
+- New projects save locally on device
+- Autosave the current project
+- Opening a project restores all frames and settings
+- The editor should prioritize smooth drawing and reliable frame save behavior
+- The previous frame should always render behind the current frame at adjustable opacity
+- The app should be usable on phones first, with clean spacing and large touch targets
+
+DELIVERABLES
+- Generate the full project structure
+- Install needed dependencies
+- Build the MVP first
+- Prioritize the Editor screen and onion-skin frame behavior before advanced export
+- Add TODO comments where GIF/video export will be added later

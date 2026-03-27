@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "5b47e523-4417-4464-a489-4872cefe9cc6"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.malonewillm.flipframe",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}
